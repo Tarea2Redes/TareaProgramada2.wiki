@@ -1,0 +1,1 @@
+En la clase ListadoLibro: se solicita al servidor (puerto 69 por defecto) , "listado" de los libros, se compara con el titulo del libro seleccionado, se muestra en la ventana  mostrarLibro ,el titulo e isbn del libro, junto con su contenido. 
