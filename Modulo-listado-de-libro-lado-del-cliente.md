@@ -1,1 +1,1 @@
-Listado 
+En la clase ListadoLibro: se solicita al servidor (puerto 69 por defecto) , "listado" por medio de la clase comunicacion, los libros que contienen los diskNode y el controllerNode responde enviando libro por libro para ser mostrado.
