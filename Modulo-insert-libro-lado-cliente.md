@@ -1,0 +1,1 @@
+En la clase InsertarLibro: se  solicita al servidor (puerto 69 por defecto)  , "registrar"  y el controllerNode responde "si" cuando el registro se concluyo, o responde "no", si debe cambiar ISBN, ya que este es único y ya existe.
