@@ -1,0 +1,1 @@
+Se hizo la interfaz gráfica  del lado del cliente,este no tiene ninguna funcionalidad, es solamente visual, se piensa obtener la información desde los campos de la interfaz y poder enviarle la información al cliente.  
