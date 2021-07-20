@@ -1,0 +1,1 @@
+En la clase MostrarLibro: se solicita al servidor (puerto 69 por defecto) , "listado" de los libros por medio clase comunicacion, donde se compara con los metadatos del libro, donde haya coincidencia mostrara los libros que cumplan con el parametro especificado.
